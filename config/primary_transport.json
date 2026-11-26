@@ -1,0 +1,28 @@
+{
+  "selections": [
+    {
+      "variant": "fixed_lambda_1",
+      "target_context": "HepG2",
+      "gene_rank": 8,
+      "rho": 1.0
+    },
+    {
+      "variant": "fixed_lambda_1",
+      "target_context": "Jurkat",
+      "gene_rank": 8,
+      "rho": 1.0
+    },
+    {
+      "variant": "fixed_lambda_1",
+      "target_context": "K562",
+      "gene_rank": 8,
+      "rho": 1.0
+    },
+    {
+      "variant": "fixed_lambda_1",
+      "target_context": "RPE1",
+      "gene_rank": 16,
+      "rho": 1.0
+    }
+  ]
+}
